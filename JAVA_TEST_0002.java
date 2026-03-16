@@ -3,7 +3,7 @@ public class JAVA_TEST_0002 {
         int n = 5;
 
         for (int i = 1; i <= n; i++) {
-            for (int s = 0; s < n - i; s++) {
+            for (int spaces = 0; spaces < n - i; spaces++) {
                 System.out.print("  ");
             }
 
